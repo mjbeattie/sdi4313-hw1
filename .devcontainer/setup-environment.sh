@@ -1,34 +1,23 @@
 #!/usr/bin/env bash
+set -euo pipefail
 
-set -x
-set -e
+export PATH="$HOME/.local/bin:$PATH"
 
-echo "Creating or updating the SDI4313_HW1 Conda environment..."
+if ! command -v uv >/dev/null 2>&1; then
+    echo "Installing uv..."
+    curl -LsSf https://astral.sh/uv/install.sh | sh
+    export PATH="$HOME/.local/bin:$PATH"
+fi
 
-conda env update \
-    --name sdi4313_hw1 \
-    --file sdi4313_conda_hw1.yml \
-    --prune
+echo "Syncing Python environment with uv..."
+uv sync
 
 echo "Checking the environment..."
-
-conda run --name sdi4313_hw1 python --version
-conda run --name sdi4313_hw1 python -m pip check
+uv run python --version
+uv run pip check
 
 echo "Registering the Jupyter kernel..."
-
-conda run --name sdi4313_hw1 python -m ipykernel install \
+uv run python -m ipykernel install \
     --user \
-    --name sdi4313_hw1 \
-    --display-name "Python (SDI4313_HW1)"
-
-echo "SDI4313_HW1 environment setup completed successfully."
-
-echo "Configuring Conda for new terminals..."
-
-conda init bash
-
-grep -qxF "conda activate sdi4313_hw1" ~/.bashrc || \
-    echo "conda activate sdi4313_hw1" >> ~/.bashrc
-
-echo "New terminals will automatically activate the sdi4313_hw1 environment."
+    --name="sdi4313-hw1-uv" \
+    --display-name="Python (uv - sdi4313-hw1)"
