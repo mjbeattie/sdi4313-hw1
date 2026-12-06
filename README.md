@@ -1,15 +1,19 @@
-# AAI and DSAI 4323/5323 Lesson 10
+# SDI4313 Homework 1 - Thinking Analytically
 ## University of Oklahoma
 
-This repository contains the files for the instruction and assignment for _Lesson 10: Exploratory Data Analysis for Fairness_.
-The file I walked through in class is included here for you to run. It is _instructional_eda.ipynb_. This is a Jupyter notebook
-you can run to see how the EDA routines work.
+This repository contains the files for the instruction and assignment for _Lesson 1: Thinking Analytically_.
+For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw1_yourname.ipynb_,
+which is located in the _src_ directory of this repository.
 
-The second file is the code skeleton required to complete the assignment. It is _eda_homework.ipynb_.
+All of your answers should go into the markdown answer blocks in the notebook. At the top, replace /<your name here/>
+with your name. Once you've completed the notebook, save it to your repository. Replace _yourname_ with your last name
+in the file name. Download the completed notebook and save it to a readable PDF file. Upload your PDF file into the
+assignment submission section on Canvas.
 
-__Assignment instructions:__
-In this assignment, you will conduct a full fairness EDA on a dataset containing information on communities and crime.  You can use the EDA notebook from class as a guide.  Use the Jupyter notebook _instructional_eda.ipynb_.  The notebook gets you started by importing libraries for the work and to get the dataset.  It then reads in the data and sets up some variable sets.  You will enter code blocks to conduct the EDA.  Read through the entire notebook before beginning your work.
+### Working with the notebook ###
+You can either copy this repository to your local computer and run everything locally or you can run it in a
+GitHub Codespace. If you want to do the latter, simply launch a codespace from your cloned repository. After you
+are done with the assignment, make sure to synch changes you made to files in the codespace back to your repo.
+Then delete the codespace you launched. If you don't you will run out of codespace memory after a few assignments.
 
-There are seven questions at the bottom of the notebook you must answer from your analysis.  The questions contain some tips on how to structure certain elements of your EDA.  There are also some hints to get started in the first open code block.
-
-Save your notebook as _aai4323_hw10_<your name>.ipynb_.  Upload your completed notebook as a submission to this assignment.  It will be run for accuracy to check your code and your questions will be graded.  This assignment is worth 200 points.
+This assignment is worth 100 points.
