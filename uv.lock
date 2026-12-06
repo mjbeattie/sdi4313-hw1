@@ -1280,7 +1280,7 @@ wheels = [
 ]
 
 [[package]]
-name = "sdi4313-hw1-uv"
+name = "sdi4313-hw1"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
