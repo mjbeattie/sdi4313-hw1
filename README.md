@@ -5,7 +5,7 @@ This repository contains the files for the instruction and assignment for _Lesso
 For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw1_yourname.ipynb_,
 which is located in the _src_ directory of this repository.
 
-All of your answers should go into the markdown answer blocks in the notebook. At the top, replace /<your name here/>
+All of your answers should go into the markdown answer blocks in the notebook. At the top, replace \<your name here\>
 with your name. Once you've completed the notebook, save it to your repository. Replace _yourname_ with your last name
 in the file name. Download the completed notebook and save it to a readable PDF file. Upload your PDF file into the
 assignment submission section on Canvas.
